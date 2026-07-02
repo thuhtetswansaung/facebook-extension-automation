@@ -1,0 +1,21 @@
+{
+    "name": "job apply",
+    "version": "0.1",
+    "manifest_version": 3,
+    "description": "chrome extension tutorial",
+    "permissions": ["storage", "tabs", "activeTab"],
+    "content_scripts": [
+        {
+            "matches": ["https://web.facebook.com/*"],
+            "js": ["./scripts/script.js"],
+            "css": ["./css/style.css"]
+        }
+    ],
+    "background": {
+        "service_worker": "./scripts/background.js"
+    },
+    "action": {
+        "default_title": "chrome extension title",
+        "default_popup": "popup.html"
+    }
+}
