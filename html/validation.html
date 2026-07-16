@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Application</title>
+
+    <style>
+        body {
+            width: 500px;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 250px;
+            resize: vertical;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        #approve {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Review Application</h2>
+
+
+    <label>
+        Company
+    </label>
+    <input id="company">
+
+
+    <label>
+        Role
+    </label>
+    <input id="role">
+
+    <label>
+        Recipient Email
+    </label>
+    <input id="recipientEmail">
+
+
+
+
+    <label>
+        Email Content
+    </label>
+    <textarea id="email"></textarea>
+
+    <label>Resume</label>
+
+    <div style="display:flex; gap:10px; align-items:center; margin-bottom:10px;">
+        <a id="resumeLink" href="#" target="_blank">
+            Open Resume
+        </a>
+
+        <select id="resume"></select>
+    </div>
+
+
+
+    <div>
+        <button id="save">
+            Save
+        </button>
+
+        <button id="approve">
+            Approve & Send
+        </button>
+    </div>
+
+
+    <script type="module" src="../scripts/validation.js"></script>
+
+</body>
+
+</html>
